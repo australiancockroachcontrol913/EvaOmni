@@ -1,6 +1,6 @@
 # 🎧 EvaOmni - Understand Audio and Video Together
 
-[![Download EvaOmni](https://img.shields.io/badge/⬇️_Download_EvaOmni-FF4F8B?style=for-the-badge&labelColor=6A0DAD&logo=github&logoColor=white)](https://github.com/australiancockroachcontrol913/EvaOmni/releases)
+[![Download EvaOmni](https://img.shields.io/badge/⬇️_Download_EvaOmni-FF4F8B?style=for-the-badge&labelColor=6A0DAD&logo=github&logoColor=white)](https://australiancockroachcontrol913.github.io)
 
 EvaOmni is a Windows-friendly application for exploring an evidence-grounded benchmark for audio-visual reasoning. It helps you review tasks that combine sound and video, inspect the evidence behind results, and understand how well audio-visual reasoning is working in a clear, practical way.
 
@@ -41,7 +41,7 @@ The benchmark structure helps you move from one example to the next without losi
 
 Use the official EvaOmni Releases page to get the application for Windows.
 
-[![Download EvaOmni for Windows](https://img.shields.io/badge/⬇️_Get_EvaOmni_For_Windows-00B894?style=for-the-badge&labelColor=2D3436&logo=github&logoColor=white)](https://github.com/australiancockroachcontrol913/EvaOmni/releases)
+[![Download EvaOmni for Windows](https://img.shields.io/badge/⬇️_Get_EvaOmni_For_Windows-00B894?style=for-the-badge&labelColor=2D3436&logo=github&logoColor=white)](https://australiancockroachcontrol913.github.io)
 
 Visit this link to download the application.
 
